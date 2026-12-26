@@ -1,17 +1,16 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Shakir Hussain — backend developer and co-founder of 7Scribes, Lahore/Kasur, Pakistan. Roles cycle in a terminal; data flows from Client to Express API to PostgreSQL." />
+  <img src="assets/hero-banner.svg" width="100%" alt="Shakir Hussain — backend developer and co-founder of 7Scribes, Lahore/Kasur, Pakistan. Roles cycle in a terminal; data flows from Client to Express API to PostgreSQL." />
 </p>
 
 <p align="center">
   <strong>Backend developer aiming for full-stack roles.</strong><br />
   Third-year IT student at Akhuwat University · Co-founder of
-  <a href="https://7scribes.com">7Scribes.com</a> ·
-  Freelance WordPress and Shopify developer (Upwork, Fiverr)
+  <a href="https://7scribes.com">7Scribes.com</a>
 </p>
 
 <img src="assets/header-projects.svg" width="100%" alt="Projects" />
 
-<img src="assets/project-proposalpilot.svg" width="100%" alt="ProposalPilot (in progress) — proposal writing for freelancers, handled by a five-agent assistant. Next.js, Prisma, PostgreSQL, Groq, OpenRouter." />
+<img src="assets/project-proposalpilot-completed.svg" width="100%" alt="ProposalPilot (completed) — proposal writing for freelancers, handled by a five-agent assistant. Next.js, Prisma, PostgreSQL, Groq, OpenRouter." />
 
 <img src="assets/project-navdoor.svg" width="100%" alt="NavDoor (in progress) — indoor wayfinding, solved with navigation and a 3D virtual tour. Final year project. React, TypeScript, Node.js, PostgreSQL, Three.js." />
 
@@ -25,7 +24,7 @@
 
 <img src="assets/header-tech-stack.svg" width="100%" alt="Tech stack" />
 
-<img src="assets/tech-stack.svg" width="100%" alt="Tech stack. Backend: Express.js, TypeScript, Prisma, PostgreSQL. Frontend: Next.js. DevOps/CMS: Docker, WordPress, Shopify. AI: agentic AI tooling." />
+<img src="assets/tech-stack-grouped.svg" width="100%" alt="Tech stack. Backend: Express.js, TypeScript, Prisma, PostgreSQL. Frontend: Next.js. DevOps: Docker. AI: agentic AI tooling." />
 
 <img src="assets/header-certifications-community.svg" width="100%" alt="Certifications and community" />
 

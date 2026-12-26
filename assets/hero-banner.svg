@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" role="img"
+     aria-label="Shakir Hussain, backend developer and co-founder of 7Scribes, Lahore/Kasur, Pakistan. Data flows from Client to Express API to PostgreSQL.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1a30"/>
+      <stop offset="1" stop-color="#0e2a4d"/>
+    </linearGradient>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#2f7fe0" opacity="0.22"/>
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: Segoe UI, Helvetica, Arial, sans-serif; }
+    .prompt { font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace; font-size: 30px; font-weight: 700; fill: #2ee59d; }
+    .name { font-size: 84px; font-weight: 800; fill: #ffffff; letter-spacing: -1px; }
+    .sub { font-size: 27px; fill: #c7d7ea; }
+    .role-text { font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace; font-size: 28px; fill: #2ee59d; }
+    .flow-label { font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace; font-size: 27px; font-weight: 700; fill: #ffffff; text-anchor: middle; }
+    .fade-up { animation: fadeUp .8s ease backwards; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+    .role { opacity: 0; animation: roleCycle 12s linear infinite; }
+    .role-first { opacity: 1; }
+    @keyframes roleCycle {
+      0% { opacity: 0; } 3% { opacity: 1; } 30% { opacity: 1; }
+      33.3% { opacity: 0; } 100% { opacity: 0; }
+    }
+    .cover { fill: #071426; transform: scaleX(0); transform-origin: 662px 0; animation: reveal 1.5s steps(26) both infinite; animation-duration: 12s; }
+    @keyframes reveal {
+      0% { transform: scaleX(1); } 12.5% { transform: scaleX(0); }
+      33.3% { transform: scaleX(0); } 34% { transform: scaleX(1); } 100% { transform: scaleX(1); }
+    }
+    .caret { fill: #2ee59d; opacity: 0; animation: caretMove 12s steps(26) both infinite, blink 1s step-end infinite; }
+    @keyframes caretMove {
+      0% { transform: translateX(0); } 12.5% { transform: translateX(var(--travel)); }
+      33.3% { transform: translateX(var(--travel)); } 34% { transform: translateX(0); }
+      100% { transform: translateX(0); }
+    }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: .15; } }
+    .flow-box { animation: fadeUp .7s ease backwards; }
+    .flow-box rect { fill: #10294a; stroke: #2f7fe0; stroke-width: 2; }
+    .flow-line { stroke: #7db8f5; stroke-width: 3; stroke-dasharray: 8 8; animation: dash 1.2s linear infinite; }
+    .flow-arrow { fill: none; stroke: #7db8f5; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    @keyframes dash { to { stroke-dashoffset: -16; } }
+    .flow-dot { fill: #2ee59d; }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .fade-up, .flow-box { opacity: 1; }
+      .role { opacity: 0; } .role:first-of-type { opacity: 1; }
+      .cover, .caret, .flow-dot { display: none; }
+    }
+  </style>
+  <rect width="1000" height="520" rx="24" fill="url(#bg)"/>
+  <rect width="1000" height="520" rx="24" fill="url(#dots)"/>
+  <rect x="0" y="0" width="10" height="520" fill="#2ee59d"/>
+  <g class="fade-up" style="animation-delay:.1s">
+    <text x="60" y="96" class="prompt">&gt;_ hello, I am</text>
+  </g>
+  <g class="fade-up" style="animation-delay:.3s">
+    <text x="56" y="184" class="name">Shakir Hussain</text>
+  </g>
+  <g class="fade-up" style="animation-delay:.55s">
+    <rect x="60" y="218" width="640" height="84" rx="14" fill="#071426" stroke="#1d4a7a" stroke-width="2"/>
+    <text x="82" y="272" class="prompt">&gt;</text>
+    
+    <g class="role role-first" style="animation-delay:0s">
+      <text x="118" y="272" class="role-text">Backend Developer</text>
+      <rect class="cover" x="112" y="242" width="550" height="42" style="animation-delay:0s"/>
+      <rect class="caret" x="114" y="246" width="10" height="34" style="--travel:285px;animation-delay:0s"/>
+    </g>
+    <g class="role" style="animation-delay:4s">
+      <text x="118" y="272" class="role-text">Co-founder @ 7Scribes</text>
+      <rect class="cover" x="112" y="242" width="550" height="42" style="animation-delay:4s"/>
+      <rect class="caret" x="114" y="246" width="10" height="34" style="--travel:370px;animation-delay:4s"/>
+    </g>
+    <g class="role" style="animation-delay:8s">
+      <text x="118" y="272" class="role-text">Aiming for Full-Stack Roles</text>
+      <rect class="cover" x="112" y="242" width="550" height="42" style="animation-delay:8s"/>
+      <rect class="caret" x="114" y="246" width="10" height="34" style="--travel:460px;animation-delay:8s"/>
+    </g>
+  </g>
+  <g class="fade-up" style="animation-delay:.8s">
+    <text x="60" y="362" class="sub">Lahore/Kasur, Pakistan · Third-year IT student, Akhuwat University</text>
+  </g>
+  
+    <line x1="300" y1="436" x2="380" y2="436" class="flow-line"/>
+    <path d="M368 428 L380 436 L368 444" class="flow-arrow"/>
+    <line x1="620" y1="436" x2="700" y2="436" class="flow-line"/>
+    <path d="M688 428 L700 436 L688 444" class="flow-arrow"/>
+  
+    <g class="flow-box" style="animation-delay:0.9s">
+      <rect x="60" y="402" width="240" height="68" rx="14"/>
+      <text x="180" y="446" class="flow-label">Client</text>
+    </g>
+    <g class="flow-box" style="animation-delay:1.15s">
+      <rect x="380" y="402" width="240" height="68" rx="14"/>
+      <text x="500" y="446" class="flow-label">Express API</text>
+    </g>
+    <g class="flow-box" style="animation-delay:1.4s">
+      <rect x="700" y="402" width="240" height="68" rx="14"/>
+      <text x="820" y="446" class="flow-label">PostgreSQL</text>
+    </g>
+  
+    <circle r="6" class="flow-dot">
+      <animateMotion dur="2.8s" begin="0s" repeatCount="indefinite"
+        path="M180 436 L500 436 L820 436"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1"
+        dur="2.8s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="6" class="flow-dot">
+      <animateMotion dur="2.8s" begin="0.7s" repeatCount="indefinite"
+        path="M180 436 L500 436 L820 436"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1"
+        dur="2.8s" begin="0.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="6" class="flow-dot">
+      <animateMotion dur="2.8s" begin="1.4s" repeatCount="indefinite"
+        path="M180 436 L500 436 L820 436"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1"
+        dur="2.8s" begin="1.4s" repeatCount="indefinite"/>
+    </circle>
+</svg>

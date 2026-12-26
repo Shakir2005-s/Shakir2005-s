@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" width="1000" height="240" role="img" aria-label="ProposalPilot. Proposal writing for freelancers, handled by a five-agent assistant. Tech: Next.js, Prisma, PostgreSQL, Groq, OpenRouter. Status: completed.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1a30"/><stop offset="1" stop-color="#0e2a4d"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: Segoe UI, Helvetica, Arial, sans-serif; }
+    .num { font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace; font-size: 24px; font-weight: 700; fill: #2ee59d; }
+    .title { font-size: 42px; font-weight: 800; fill: #ffffff; }
+    .desc { font-size: 27px; fill: #c7d7ea; }
+    .pill { fill: #10294a; stroke: #2f7fe0; stroke-width: 2; }
+    .pill-text { font-size: 23px; font-weight: 600; fill: #7db8f5; text-anchor: middle; }
+    .status { fill: #0b3527; stroke: #2ee59d; stroke-width: 2; }
+    .status-text { font-size: 23px; font-weight: 700; fill: #2ee59d; }
+    .status-dot { fill: #2ee59d; animation: pulse 1.6s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .3; } }
+    .accent { transform-origin: 0 0; animation: grow .8s ease backwards; }
+    @keyframes grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+    .fade { animation: fadeUp .65s ease backwards; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .fade { opacity: 1; } }
+  </style>
+  <rect width="1000" height="240" rx="20" fill="url(#bg)"/>
+  <rect class="accent" x="0" y="0" width="10" height="240" fill="#2ee59d"/>
+  <g class="fade" style="animation-delay:.1s">
+    <text x="56" y="66" class="num">01</text>
+    <text x="116" y="72" class="title">ProposalPilot</text>
+  </g>
+  
+    <g class="fade" style="animation-delay:.3s">
+      <rect x="787" y="34" width="157" height="44" rx="22" class="status"/>
+      <circle cx="813" cy="56" r="7" class="status-dot"/>
+      <text x="831" y="65" class="status-text">completed</text>
+    </g>
+  <g class="fade" style="animation-delay:.28s"><text x="56" y="118" class="desc">Proposal writing for freelancers,</text><text x="56" y="154" class="desc">handled by a five-agent assistant.</text></g>
+  
+    <g class="fade" style="animation-delay:0.45s">
+      <rect x="56" y="176" width="132" height="46" rx="23" class="pill"/>
+      <text x="122" y="207" class="pill-text">Next.js</text>
+    </g>
+    <g class="fade" style="animation-delay:0.55s">
+      <rect x="204" y="176" width="119" height="46" rx="23" class="pill"/>
+      <text x="263" y="207" class="pill-text">Prisma</text>
+    </g>
+    <g class="fade" style="animation-delay:0.65s">
+      <rect x="339" y="176" width="173" height="46" rx="23" class="pill"/>
+      <text x="425" y="207" class="pill-text">PostgreSQL</text>
+    </g>
+    <g class="fade" style="animation-delay:0.75s">
+      <rect x="528" y="176" width="92" height="46" rx="23" class="pill"/>
+      <text x="574" y="207" class="pill-text">Groq</text>
+    </g>
+    <g class="fade" style="animation-delay:0.85s">
+      <rect x="636" y="176" width="173" height="46" rx="23" class="pill"/>
+      <text x="722" y="207" class="pill-text">OpenRouter</text>
+    </g>
+</svg>
