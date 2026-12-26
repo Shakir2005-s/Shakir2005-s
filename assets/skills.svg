@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 316" width="1000" height="316" role="img"
-     aria-label="Skills: Express.js, TypeScript, Prisma, PostgreSQL, Docker, Next.js, WordPress, Shopify, agentic AI tooling.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 408" width="1000" height="408" role="img"
+     aria-label="Tech stack: Express.js, TypeScript, Prisma, PostgreSQL, Docker, Next.js, WordPress, Shopify, agentic AI tooling.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0a1a30"/><stop offset="1" stop-color="#0e2a4d"/>
@@ -9,47 +9,47 @@
     text { font-family: Segoe UI, Helvetica, Arial, sans-serif; }
     .row-label { font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace; font-size: 24px; font-weight: 700; fill: #2ee59d; }
     .pill { fill: #10294a; stroke: #2f7fe0; stroke-width: 2; }
-    .pill-text { font-size: 26px; font-weight: 600; fill: #ffffff; text-anchor: middle; }
+    .pill-text { font-size: 24px; font-weight: 600; fill: #ffffff; text-anchor: middle; }
     .fade { animation: fadeUp .6s ease backwards; }
     @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .fade { opacity: 1; } }
   </style>
-  <rect width="1000" height="316" rx="20" fill="url(#bg)"/>
+  <rect width="1000" height="408" rx="20" fill="url(#bg)"/>
   <text x="48" y="82" class="row-label fade" style="animation-delay:0.1s">Backend</text>
     <g class="fade" style="animation-delay:0.22s">
-      <rect x="272" y="42" width="199" height="58" rx="29" class="pill"/>
-      <text x="371" y="81" class="pill-text">Express.js</text>
+      <rect x="272" y="42" width="173" height="58" rx="29" class="pill"/>
+      <text x="358" y="81" class="pill-text">Express.js</text>
     </g>
     <g class="fade" style="animation-delay:0.34s">
-      <rect x="493" y="42" width="199" height="58" rx="29" class="pill"/>
-      <text x="592" y="81" class="pill-text">TypeScript</text>
+      <rect x="467" y="42" width="173" height="58" rx="29" class="pill"/>
+      <text x="553" y="81" class="pill-text">TypeScript</text>
     </g>
     <g class="fade" style="animation-delay:0.46s">
-      <rect x="714" y="42" width="137" height="58" rx="29" class="pill"/>
-      <text x="782" y="81" class="pill-text">Prisma</text>
-    </g><text x="48" y="174" class="row-label fade" style="animation-delay:0.61s">Data &amp; tools</text>
-    <g class="fade" style="animation-delay:0.73s">
-      <rect x="272" y="134" width="199" height="58" rx="29" class="pill"/>
-      <text x="371" y="173" class="pill-text">PostgreSQL</text>
+      <rect x="662" y="42" width="119" height="58" rx="29" class="pill"/>
+      <text x="721" y="81" class="pill-text">Prisma</text>
     </g>
+    <g class="fade" style="animation-delay:0.58s">
+      <rect x="803" y="42" width="173" height="58" rx="29" class="pill"/>
+      <text x="889" y="81" class="pill-text">PostgreSQL</text>
+    </g><text x="48" y="174" class="row-label fade" style="animation-delay:0.73s">Frontend</text>
     <g class="fade" style="animation-delay:0.85s">
-      <rect x="493" y="134" width="137" height="58" rx="29" class="pill"/>
-      <text x="561" y="173" class="pill-text">Docker</text>
+      <rect x="272" y="134" width="132" height="58" rx="29" class="pill"/>
+      <text x="338" y="173" class="pill-text">Next.js</text>
+    </g><text x="48" y="266" class="row-label fade" style="animation-delay:1.0s">DevOps/CMS</text>
+    <g class="fade" style="animation-delay:1.12s">
+      <rect x="272" y="226" width="119" height="58" rx="29" class="pill"/>
+      <text x="331" y="265" class="pill-text">Docker</text>
     </g>
-    <g class="fade" style="animation-delay:0.97s">
-      <rect x="652" y="134" width="152" height="58" rx="29" class="pill"/>
-      <text x="728" y="173" class="pill-text">Next.js</text>
-    </g><text x="48" y="266" class="row-label fade" style="animation-delay:1.1199999999999999s">Web &amp; AI</text>
     <g class="fade" style="animation-delay:1.24s">
-      <rect x="272" y="226" width="183" height="58" rx="29" class="pill"/>
-      <text x="363" y="265" class="pill-text">WordPress</text>
+      <rect x="413" y="226" width="159" height="58" rx="29" class="pill"/>
+      <text x="492" y="265" class="pill-text">WordPress</text>
     </g>
     <g class="fade" style="animation-delay:1.36s">
-      <rect x="477" y="226" width="152" height="58" rx="29" class="pill"/>
-      <text x="553" y="265" class="pill-text">Shopify</text>
-    </g>
-    <g class="fade" style="animation-delay:1.48s">
-      <rect x="651" y="226" width="323" height="58" rx="29" class="pill"/>
-      <text x="812" y="265" class="pill-text">Agentic AI tooling</text>
+      <rect x="594" y="226" width="132" height="58" rx="29" class="pill"/>
+      <text x="660" y="265" class="pill-text">Shopify</text>
+    </g><text x="48" y="358" class="row-label fade" style="animation-delay:1.5100000000000002s">AI</text>
+    <g class="fade" style="animation-delay:1.63s">
+      <rect x="272" y="318" width="281" height="58" rx="29" class="pill"/>
+      <text x="412" y="357" class="pill-text">Agentic AI tooling</text>
     </g>
 </svg>
