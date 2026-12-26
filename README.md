@@ -25,9 +25,9 @@
 
 <img src="assets/header-tech-stack.svg" width="100%" alt="Tech stack" />
 
-<img src="assets/skills.svg" width="100%" alt="Tech stack. Backend: Express.js, TypeScript, Prisma, PostgreSQL. Frontend: Next.js. DevOps/CMS: Docker, WordPress, Shopify. AI: agentic AI tooling." />
+<img src="assets/tech-stack.svg" width="100%" alt="Tech stack. Backend: Express.js, TypeScript, Prisma, PostgreSQL. Frontend: Next.js. DevOps/CMS: Docker, WordPress, Shopify. AI: agentic AI tooling." />
 
-<img src="assets/header-certifications.svg" width="100%" alt="Certifications and community" />
+<img src="assets/header-certifications-community.svg" width="100%" alt="Certifications and community" />
 
 - **Certifications:** Google AI Essentials · ChatGPT Prompt Engineering · Anthropic Agent Skills
 - Helped establish my institution's **Programming Society**
