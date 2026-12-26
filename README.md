@@ -1,50 +1,58 @@
-# Shakir Hussain
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Shakir Hussain — backend developer, co-founder of 7Scribes, Lahore/Kasur, Pakistan" />
+</p>
 
-**Full Stack Developer | Next.js · TypeScript · Node.js · PostgreSQL**  
-Co-Founder @ [7Scribes](https://7scribes.com) · Ex-Intern @ Arbisoft & Hatzs Dimension · Pakistan
+<p align="center">
+  Backend developer aiming for full-stack roles. I build APIs, databases and
+  AI-powered tools — and co-founded <a href="https://7scribes.com">7Scribes.com</a>.
+</p>
 
-I build full-stack web products — from Next.js interfaces to the APIs, databases, and server-side logic behind them. My focus is clean architecture, reliable backends, and products that solve a real business problem.
+<img src="assets/header-about.svg" width="100%" alt="About me" />
 
-## What I build
+- Third-year IT student at **Akhuwat University**, based in Lahore/Kasur, Pakistan
+- Backend developer, aiming for **full-stack roles**
+- Freelance **WordPress and Shopify** developer (Upwork, Fiverr)
+- Co-founder of **[7Scribes.com](https://7scribes.com)**
+- Helped establish my institution's **Programming Society**
+- Taught a **Git/GitHub session** for junior developers
 
-- **Full-stack web applications** — dashboards, SaaS products, and business tools
-- **APIs & backends** — authentication, role-based access, REST APIs, and database design
-- **AI-powered features** — research agents, LLM integrations, and workflow automation
-- **Client websites & stores** — WordPress and Shopify builds alongside custom development
+<img src="assets/header-skills.svg" width="100%" alt="Skills" />
 
-## Tech stack
+<img src="assets/skills.svg" width="100%" alt="Express.js, TypeScript, Prisma, PostgreSQL, Docker, Next.js, WordPress, Shopify, agentic AI tooling" />
 
-**Frontend:** Next.js · React · TypeScript · JavaScript  
-**Backend:** Node.js · Express.js · FastAPI · Python · REST APIs  
-**Database:** PostgreSQL · Prisma · MySQL · MongoDB  
-**Tools & DevOps:** Docker · Git · Linux  
-**AI:** LLMs · Agentic AI · MCP Servers · Chatbots
+<img src="assets/header-experience.svg" width="100%" alt="Internships" />
 
-## Experience
+**Arbisoft — AI-Focused Internship Program 2026** · 8 weeks, remote
+Web frontend, REST API, research agent, custom MCP server and a self-directed AI build.
 
-- **Co-Founder, 7Scribes** — AI solutions, full-stack development, and digital growth for startups and small businesses
-- **AI-Focused Intern, Arbisoft** — web fundamentals and agentic AI, including REST APIs, research agents, and MCP servers
-- **Backend Developer Intern, Hatzs Dimension** — backend work on a lead management system, including CRM features, authentication, and API handoffs
+**Hatzs Dimension — Backend Developer Intern** · 2 months
+Lead management CRM, authentication (JWT, OTP 2FA), role-based access control,
+security fixes and API handoff docs.
 
-## Featured work
+<img src="assets/header-projects.svg" width="100%" alt="Projects" />
 
-- **[Lead Management System](https://github.com/Shakir2005-s/lead-management-system)** — production-aware backend built with Express, Prisma ORM, PostgreSQL, JWT authentication, and role-based access control
-- **ProposalPilot** — AI-powered proposal-writing assistant for freelancers, a five-agent system built during Arbisoft's AI-Focused Internship
-- **Speech Highlighter** — highlights words in real time as they are spoken, built for reading and presentation practice
-- **NavDoor** — final-year project: a campus navigation and access system with role-based administration, OTP password reset, and login rate limiting
-- **[FlashCard](https://github.com/Shakir2005-s/FlashCard)** — React application for creating and reviewing study cards
-- **7Scribes** — [7scribes.com](https://7scribes.com) — the agency I co-founded for web, app, and AI product development
+<img src="assets/project-proposalpilot.svg" width="100%" alt="ProposalPilot (in progress) — five-agent proposal assistant for freelancers. Next.js, Prisma, PostgreSQL, Groq, OpenRouter." />
 
-## Currently
+<img src="assets/project-navdoor.svg" width="100%" alt="NavDoor (in progress) — indoor navigation and 3D virtual tour, final year project. React, TypeScript, Node.js, PostgreSQL, Three.js." />
 
-- Building client products at 7Scribes
-- Studying Information Technology at Akhuwat University (third year)
-- Exploring agentic AI and reading open-source codebases to sharpen how I design systems
+<img src="assets/project-shop-admin.svg" width="100%" alt="Shop Admin Panel — catalogue, checkout and reporting over 100k products and 120k orders, with oversell protection. Next.js, Express, PostgreSQL." />
 
-## Connect
+<img src="assets/project-ai-blog.svg" width="100%" alt="AI Blog Automation — blog automation workflow. n8n, Groq API, SerpAPI, JavaScript." />
 
-- **LinkedIn:** [linkedin.com/in/shakir-hussain786](https://www.linkedin.com/in/shakir-hussain786/)
-- **Website:** [7scribes.com](https://7scribes.com)
-- **Email:** contact@7scribes.com
+<img src="assets/header-certifications.svg" width="100%" alt="Certifications" />
 
-Open to full-stack roles, freelance projects, and collaboration on web and AI products.
+- Google AI Essentials
+- ChatGPT Prompt Engineering
+- Anthropic Agent Skills
+
+<img src="assets/header-contact.svg" width="100%" alt="Contact" />
+
+<p align="center">
+  <a href="https://github.com/Shakir2005-s"><strong>GitHub</strong> · Shakir2005-s</a>
+  &nbsp;|&nbsp;
+  <a href="https://www.linkedin.com/in/shakir-hussain786/"><strong>LinkedIn</strong> · shakir-hussain786</a>
+  &nbsp;|&nbsp;
+  <a href="mailto:contact@7scribes.com"><strong>Email</strong> · contact@7scribes.com</a>
+</p>
+
+<p align="center"><code>Client → Express API → PostgreSQL</code></p>

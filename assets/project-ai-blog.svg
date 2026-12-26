@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" width="1000" height="240" role="img" aria-label="AI Blog Automation. Blog automation workflow. Tech: n8n, Groq API, SerpAPI, JavaScript.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1a30"/><stop offset="1" stop-color="#0e2a4d"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: Segoe UI, Helvetica, Arial, sans-serif; }
+    .num { font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace; font-size: 24px; font-weight: 700; fill: #2ee59d; }
+    .title { font-size: 42px; font-weight: 800; fill: #ffffff; }
+    .desc { font-size: 27px; fill: #c7d7ea; }
+    .pill { fill: #10294a; stroke: #2f7fe0; stroke-width: 2; }
+    .pill-text { font-size: 23px; font-weight: 600; fill: #7db8f5; text-anchor: middle; }
+    .status { fill: #0b3527; stroke: #2ee59d; stroke-width: 2; }
+    .status-text { font-size: 23px; font-weight: 700; fill: #2ee59d; }
+    .status-dot { fill: #2ee59d; animation: pulse 1.6s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .3; } }
+    .accent { transform-origin: 0 0; animation: grow .8s ease backwards; }
+    @keyframes grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+    .fade { animation: fadeUp .65s ease backwards; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .fade { opacity: 1; } }
+  </style>
+  <rect width="1000" height="240" rx="20" fill="url(#bg)"/>
+  <rect class="accent" x="0" y="0" width="10" height="240" fill="#2ee59d"/>
+  <g class="fade" style="animation-delay:.1s">
+    <text x="56" y="66" class="num">04</text>
+    <text x="116" y="72" class="title">AI Blog Automation</text>
+  </g>
+  
+  <g class="fade" style="animation-delay:.28s"><text x="56" y="118" class="desc">Blog automation workflow.</text></g>
+  
+    <g class="fade" style="animation-delay:0.45s">
+      <rect x="56" y="168" width="78" height="46" rx="23" class="pill"/>
+      <text x="95" y="199" class="pill-text">n8n</text>
+    </g>
+    <g class="fade" style="animation-delay:0.55s">
+      <rect x="150" y="168" width="146" height="46" rx="23" class="pill"/>
+      <text x="223" y="199" class="pill-text">Groq API</text>
+    </g>
+    <g class="fade" style="animation-delay:0.65s">
+      <rect x="312" y="168" width="132" height="46" rx="23" class="pill"/>
+      <text x="378" y="199" class="pill-text">SerpAPI</text>
+    </g>
+    <g class="fade" style="animation-delay:0.75s">
+      <rect x="460" y="168" width="173" height="46" rx="23" class="pill"/>
+      <text x="546" y="199" class="pill-text">JavaScript</text>
+    </g>
+</svg>
